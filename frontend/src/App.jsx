@@ -1,4 +1,5 @@
 import './styles/style.css';
+import Contact from './pages/Contact.jsx';
 
 function App() {
   const skills = [
@@ -147,6 +148,8 @@ function App() {
           </div>
 
         </div>
+
+        <Contact />
       </section>
 
       <footer>
